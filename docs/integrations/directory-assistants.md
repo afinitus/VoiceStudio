@@ -15,7 +15,7 @@ Connectors in `electron/src/renderer/src/features/integrations/connectors/assist
 | Amazon Quick Suite | [MCP integration](https://docs.aws.amazon.com/quicksuite/latest/userguide/mcp-integration.html) | AWS site favicon |
 | Raycast | [Model Context Protocol](https://manual.raycast.com/ai/model-context-protocol) | Simple Icons 15.0.0 `raycast` |
 | LM Studio | [MCP](https://lmstudio.ai/docs/app/mcp) | lmstudio.ai favicon |
-| Open WebUI | [MCP](https://docs.openwebui.com/features/extensibility/mcp) | openwebui.com favicon |
+| Open WebUI | [MCP](https://docs.openwebui.com/features/tools/mcp) | openwebui.com favicon |
 | LibreChat | [mcpServers](https://www.librechat.ai/docs/configuration/librechat_yaml/object_structure/mcp_servers) | librechat.ai favicon |
 | AnythingLLM | [MCP compatibility](https://docs.anythingllm.com/mcp-compatibility/overview) | GitHub org avatar (Mintplex-Labs) |
 | Cherry Studio | [MCP config](https://docs.cherry-ai.com/advanced-basic/mcp/config) (keys from `CherryHQ/cherry-studio` source) | GitHub org avatar (CherryHQ) |
