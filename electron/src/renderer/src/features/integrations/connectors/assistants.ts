@@ -190,7 +190,7 @@ export const ASSISTANT_CONNECTORS: ConnectorEntry[] = [
     url: 'https://openwebui.com',
     category: 'assistants',
     logo: openWebuiLogo,
-    docs: 'https://docs.openwebui.com/features/extensibility/mcp',
+    docs: 'https://docs.openwebui.com/features/tools/mcp',
     capabilities: ['mcp', 'selfHost'],
     shape: {
       kind: 'custom',
