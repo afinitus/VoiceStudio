@@ -30,10 +30,10 @@ TOKEN_DIR="data/emilia/tokens"
 TOKENIZER_PATH="eustlb/higgs-audio-v2-tokenizer"
 
 # Training config file
-TRAIN_CONFIG="config/train_config_emilia.json"
+TRAIN_CONFIG="$(dirname "$0")/config/train_config_emilia.json"
 
 # Data config file
-data_config="config/data_config_emilia.json"
+data_config="$(dirname "$0")/config/data_config_emilia.json"
 
 # Output directory for checkpoints
 OUTPUT_DIR="exp/omnivoice_emilia"
@@ -109,7 +109,7 @@ if [ $stage -le 2 ] && [ $stop_stage -ge 2 ]; then
         --gpu_ids "${GPU_IDS}" \
         --num_processes ${NUM_GPUS} \
         -m omnivoice.cli.train \
-        --train_config ${TRAIN_CONFIG} \
-        --data_config ${data_config} \
+        --train_config "${TRAIN_CONFIG}" \
+        --data_config "${data_config}" \
         --output_dir ${OUTPUT_DIR}
 fi

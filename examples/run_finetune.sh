@@ -26,10 +26,10 @@ TOKEN_DIR="data/finetune/tokens"
 TOKENIZER_PATH="eustlb/higgs-audio-v2-tokenizer"
 
 # Training config file
-TRAIN_CONFIG="config/train_config_finetune.json"
+TRAIN_CONFIG="$(dirname "$0")/config/train_config_finetune.json"
 
 # Data config file
-data_config="config/data_config_finetune.json"
+data_config="$(dirname "$0")/config/data_config_finetune.json"
 
 # Output directory for fine-tuned checkpoints
 OUTPUT_DIR="exp/omnivoice_finetune"
@@ -77,7 +77,7 @@ if [ $stage -le 1 ] && [ $stop_stage -ge 1 ]; then
         --gpu_ids "${GPU_IDS}" \
         --num_processes ${NUM_GPUS} \
         -m omnivoice.cli.train \
-        --train_config ${TRAIN_CONFIG} \
-        --data_config ${data_config} \
+        --train_config "${TRAIN_CONFIG}" \
+        --data_config "${data_config}" \
         --output_dir ${OUTPUT_DIR}
 fi
